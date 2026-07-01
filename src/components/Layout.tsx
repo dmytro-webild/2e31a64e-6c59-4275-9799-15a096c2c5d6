@@ -9,32 +9,25 @@ import { StyleProvider } from "@/components/ui/StyleProvider";
 export default function Layout() {
   const navItems = [
   {
-    "name": "About",
-    "href": "#about"
+    "name": "About",    "href": "#about"
   },
   {
-    "name": "Services",
-    "href": "#services"
+    "name": "Services",    "href": "#services"
   },
   {
-    "name": "Testimonials",
-    "href": "#testimonials"
+    "name": "Testimonials",    "href": "#testimonials"
   },
   {
-    "name": "FAQ",
-    "href": "#faq"
+    "name": "FAQ",    "href": "#faq"
   },
   {
-    "name": "Hero",
-    "href": "#hero"
+    "name": "Hero",    "href": "#hero"
   },
   {
-    "name": "Pricing",
-    "href": "#pricing"
+    "name": "Pricing",    "href": "#pricing"
   },
   {
-    "name": "Metrics",
-    "href": "#metrics"
+    "name": "Metrics",    "href": "#metrics"
   }
 ];
 
@@ -44,10 +37,9 @@ export default function Layout() {
       <SectionErrorBoundary name="navbar">
         <NavbarFloatingLogo
       logo="Tak Kee Auto"
+      logoImageSrc="https://storage.googleapis.com/webild/default/no-image.jpg?id=hsjenf"
       ctaButton={{
-        text: "Contact Us",
-        href: "#contact",
-      }}
+        text: "Contact Us",        href: "#contact"}}
      navItems={navItems} />
       </SectionErrorBoundary>
       <main className="flex-grow">
@@ -59,17 +51,11 @@ export default function Layout() {
       copyright="© 2024 Tak Kee Auto Service. All rights reserved."
       socialLinks={[
         {
-          icon: Facebook,
-          href: "#",
-        },
+          icon: "Facebook",          href: "#"},
         {
-          icon: Instagram,
-          href: "#",
-        },
+          icon: "Instagram",          href: "#"},
         {
-          icon: MapPin,
-          href: "#",
-        },
+          icon: "MapPin",          href: "#"},
       ]}
     />
       </SectionErrorBoundary>
